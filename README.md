@@ -26,7 +26,7 @@ Merge multiple PDF files into one, entirely in the browser. Files are never uplo
 
 ```mermaid
 flowchart LR
-    A[User] --> B[3 PDF Merger (Beginner)]
+    A[User] --> B["3 PDF Merger (Beginner)"]
     B --> C[Core Features]
     C --> D[Result]
 ```
